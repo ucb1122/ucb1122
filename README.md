@@ -16,14 +16,12 @@ degree = "B.A. (Class of 2025)";
 - B.A. in Cognitive Science
 - Class of 2025
 
-### Hanwha Systems BEYOND SW Camp
+### Hanwha Systems BEYOND SW Camp (Sep 2026 – Mar 2026)
 - 21st Cohort | Backend Development Track
-- Approximately 960 hours of training
 - Java, Spring Boot, Database & Backend Engineering
 
-### KB-Bridge Financial Data & AI Training
+### KB-Bridge Financial Data & AI Training (Aug 2026 – Nov 2026)
 - Financial Data Analysis & AI-based Automation
-- Approximately 960 hours of training
 - Python, SQL, n8n, Public Data APIs
 
 ## TECH STACK
@@ -40,9 +38,10 @@ degree = "B.A. (Class of 2025)";
 
 <img src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/prometheus-E6522D?style=for-the-badge&logo=prometheus&logoColor=white"> <img src="https://img.shields.io/badge/grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"> <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/fork-007ACC?style=for-the-badge&logo=gitkraken&logoColor=white"> <img src="https://img.shields.io/badge/jira-0052CC?style=for-the-badge&logo=jira&logoColor=white">
 
-## CERTIFICATIONS
+## CERTIFICATIONS & AWARDS
 
-- SQL Developer (SQLD)
+- Korean American Scholarship Award (KASA) Recipient Aug 2023
+- SQL Developer (SQLD) Dec 2026
 
 ## CONTACT & LINKS
 

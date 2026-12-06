@@ -46,5 +46,5 @@ degree = "B.A. (Class of 2025)";
 ## CONTACT & LINKS
 
 ```java
-email = "ucb1122@berkeley.edu";
+email = "jhh1122@berkeley.edu";
 ```

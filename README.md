@@ -1,12 +1,4 @@
 ![header](https://capsule-render.vercel.app/api?type=blur&height=750&color=0A174E&text=Hi%20there!%20Welcome%20to%20my%20GitHub.&textBg=false&fontColor=F5D042&fontSize=20&fontAlign=50&animation=fadeIn&rotate=0&desc=Heeheon%20Jin&descAlignY=50&descAlign=50&fontAlignY=45&descSize=50&section=header)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=10000&color=FF9500&width=435&separator=%3C&lines=name+%3D+%22Heeheon+Jin%22;)](https://git.io/typing-svg)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=10000&color=FF9500&width=435&separator=%3C&lines=nationality+%3D+%22Republic+of+Korea%22;)](https://git.io/typing-svg)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=10000&color=FF9500&width=435&separator=%3C&lines=birthDate+%3D+000000;)](https://git.io/typing-svg)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=10000&color=FF9500&width=435&separator=%3C&lines=major+%3D+%22Cognitive+Science%22;)](https://git.io/typing-svg)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=10000&color=FF9500&width=435&separator=%3C&lines=university+%3D+%22go+bears!%22;)](https://git.io/typing-svg)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=10000&color=FF9500&width=435&separator=%3C&lines=degree+%3D+%22B.A.+(Class+of+2025)%22;)](https://git.io/typing-svg)
-  
-![header](https://capsule-render.vercel.app/api?type=blur&height=750&color=0A174E&text=Hi%20there!%20Welcome%20to%20my%20GitHub.&textBg=false&fontColor=F5D042&fontSize=20&fontAlign=50&animation=fadeIn&rotate=0&desc=Heeheon%20Jin&descAlignY=50&descAlign=50&fontAlignY=45&descSize=50&section=header)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=10000&color=FF9500&width=435&separator=%3C&lines=name+%3D+%22Heeheon+Jin%22;)](https://git.io/typing-svg)
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=10000&color=FF9500&width=435&separator=%3C&lines=nationality+%3D+%22Republic+of+Korea%22;)](https://git.io/typing-svg)
@@ -62,10 +54,3 @@ degree = "B.A. (Class of 2025)";
 ```java
 email = "ucb1122@berkeley.edu";
 ```
-CERTIFICATIONS
-
-<!-- Add verified certifications here -->
-
-CONTACT & LINKS
-
-email = "ucb1122@berkeley.edu";

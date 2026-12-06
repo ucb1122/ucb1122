@@ -40,8 +40,8 @@ degree = "B.A. (Class of 2025)";
 
 ## CERTIFICATIONS & AWARDS
 
-- Korean American Scholarship Award (KASA) Recipient Aug 2023
-- SQL Developer (SQLD) Dec 2026
+- SQL Developer (SQLD) (Dec 2026)
+- Korean American Scholarship Award (KASA) Recipient (Aug 2023)
 
 ## CONTACT & LINKS
 

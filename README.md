@@ -16,13 +16,13 @@ degree = "B.A. (Class of 2025)";
 - B.A. in Cognitive Science
 - Class of 2025
 
-### Hanwha Systems BEYOND SW Camp (Sep 2026 – Mar 2026)
-- 21st Cohort | Backend Development Track
-- Java, Spring Boot, Database & Backend Engineering
-
 ### KB-Bridge Financial Data & AI Training (Aug 2026 – Nov 2026)
 - Financial Data Analysis & AI-based Automation
 - Python, SQL, n8n, Public Data APIs
+
+### Hanwha Systems BEYOND SW Camp (Sep 2025 – Mar 2026)
+- 21st Cohort | Backend Development Track
+- Java, Spring Boot, Database & Backend Engineering
 
 ## TECH STACK
 

@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=blur&height=750&color=0A174E&text=Hi%20there!%20Welcome%20to%20my%20GitHub.&textBg=false&fontColor=F5D042&fontSize=20&fontAlign=50&animation=fadeIn&rotate=0&desc=Heeheon%20Jin&descAlignY=50&descAlign=50&fontAlignY=45&descSize=50&section=header)
+![header](https://capsule-render.vercel.app/api?type=blur&height=750&color=0A174E&text=Hi%20there!%20Welcome%20to%20my%20GitHub.&textBg=false&fontColor=F5D042&fontSize=20&fontAlign=50&animation=fadeIn&rotate=0&desc=Heeheon%20Jin&descAlignY=50&descAlign=50&fontAlignY=45&descSize=50§ion=header)
 
 ## ABOUT ME
 
@@ -42,6 +42,13 @@ degree = "B.A. (Class of 2025)";
 
 - SQL Developer (SQLD) (Dec 2026)
 - Korean American Scholarship Award (KASA) Recipient (Aug 2023)
+
+## GITHUB STATS
+
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ucb1122&theme=default" alt="GitHub Statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ucb1122&theme=default" alt="Most Used Languages" />
+</p>
 
 ## CONTACT & LINKS
 

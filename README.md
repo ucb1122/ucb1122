@@ -46,8 +46,7 @@ degree = "B.A. (Class of 2025)";
 ## GITHUB STATS
 
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ucb1122&theme=default" alt="GitHub Statistics" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ucb1122&theme=default" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ucb1122&show_icons=true&hide_border=false" alt="GitHub Stats" />
 </p>
 
 ## CONTACT & LINKS
